@@ -11,4 +11,4 @@ Usage:
 	$column-margin-top: 1
 )
 ```
-The spacing is only added between the children - not to the first child (or the last if you use `$column-margin-bottom`.
+The spacing is only added between the children - not to the first child (or the last when using `$column-margin-bottom` instead).
