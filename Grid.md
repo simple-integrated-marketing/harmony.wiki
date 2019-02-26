@@ -5,10 +5,10 @@ Usage:
 
 ## Spaced children
 
-When your columns collapse into a single column, the `$column-margin-top` or $column-margin-bottom` comes into play.
-The value is a multiplier that adds a vertical space to any children who are designated with `$column(...)`.
+`$column-margin-top` and `$column-margin-bottom` can be used to add vertical spacing to any children designated with `$column(...)`:
 ```
 @include grid(
 	$column-margin-top: 1
 )
 ```
+The spacing is only added between the children - not to the first child (or the last if you use `$column-margin-bottom`.
