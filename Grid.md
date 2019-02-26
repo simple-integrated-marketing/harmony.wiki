@@ -1,6 +1,16 @@
 Usage:
 ```
-@include grid();
+@include grid(
+    $nested: false,
+    $margin-top: $default-container-margin-top,
+    $margin-bottom: $default-container-margin-bottom,
+    $padding-top: $default-container-padding-top,
+    $padding-bottom: $default-container-padding-bottom,
+    $padding-right: $default-container-padding-right,
+    $padding-left: $default-container-padding-left,
+    $column-margin-top: $default-column-margin-top,
+    $column-margin-bottom: $default-column-margin-bottom
+);
 ```
 
 ## Spaced children
